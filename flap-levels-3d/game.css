@@ -1,0 +1,25 @@
+:root{color-scheme:light;--ink:#103052;--sea:#057170;--line:#c6e4eb;--sky:#eafaFF}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1.75rem;background:var(--sky)}
+body{margin:0;color:var(--ink);font:17px/1.61 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-kerning:normal}
+a{color:#026465;text-underline-offset:.2em;overflow-wrap:anywhere}a:hover{color:#8e3211}a:focus-visible{outline:3px solid #ed7400;outline-offset:3px}
+nav,main,footer{max-width:60rem;margin:0 auto;padding:1.4rem clamp(1.05rem,4vw,3rem)}
+nav,footer,.brand,.links{display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap}
+nav,footer{justify-content:space-between}
+.brand{font-family:ui-rounded,"Avenir Next",sans-serif;font-weight:900;color:var(--ink);text-decoration:none;font-size:1.24rem;gap:.76rem}
+.brand img{border-radius:24%;box-shadow:0 2px 3px #14569c33}
+.links{gap:1.1rem;font-weight:650;font-size:.95rem}
+h1,h2,h3{font-family:ui-rounded,"Avenir Next",sans-serif;font-weight:850;letter-spacing:-.02em;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2rem,7vw,3.55rem);margin:.15em 0 .4em}
+h2{font-size:clamp(1.55rem,4vw,2.1rem);margin:.6em 0}
+h3{font-size:1.22rem;margin:1.6em 0 .35em}
+p{margin:.5em 0 1.15em;text-wrap:pretty}.tag{color:var(--sea);font-size:.77rem;letter-spacing:.14em;text-transform:uppercase;font-weight:800;margin:0}
+article{background:#fff;box-shadow:0 5px 0 #cfe7f3;border:1px solid var(--line);border-radius:1.8rem;padding:clamp(1.2rem,5vw,3.6rem);margin:0 0 2rem}
+.lead{font-size:1.13rem;max-width:39em}.split{display:grid;grid-template-columns:1fr minmax(9rem,33%);align-items:center;gap:2.1rem}
+.split img{width:100%;height:auto;border-radius:1.45rem;border:5px solid var(--ink);box-shadow:0 8px 0 #dceff5}
+.pill{display:inline-block;background:var(--ink);border-radius:99px;color:#fff;text-decoration:none;padding:.69em 1.2em;margin:.4rem .3rem .4rem 0;font-weight:700}
+.pill:hover{background:#087473;color:white}.pill.alt{color:var(--ink);background:#ffde41}
+.note{background:var(--sky);padding:1em 1.3em;border-radius:1rem;margin:1.4rem 0 0}
+footer{padding-bottom:3rem;font-size:.91rem}
+@media(max-width:620px){.split{display:flex;flex-direction:column;align-items:start}.split img{max-width:16rem;align-self:center}nav{gap:.7rem}footer{gap:.65rem}main{padding-top:.25rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
